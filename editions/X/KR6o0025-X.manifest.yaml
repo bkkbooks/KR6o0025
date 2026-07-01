@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR6o0025/X/v1
+canonical_location: https://kanripo.org/bkk/KR6o0025/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 因明入正理論疏抄
+  identifiers:
+    krp: KR6o0025
+    cbeta: X53n0855
+    cbeta_old_id: X53n0855
+    authorityid: CA0003769
+    json_key: X0855
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X53/X53n0855.xml
+    old_id: X53n0855
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0025_000-X.yaml, hash: 'sha256:b58aa8240f32650ecd44838997d41f03b9b1950be7b5a16024a5b78d42dbe3d8'}
+  - {seq: 1, filename: KR6o0025_001-X.yaml, hash: 'sha256:63c7b00776e136a59cabd53417a74bce438603c276bb2c9a8fa3b16a76cdcd2c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6o0025_000-X.markers.yaml, hash: 'sha256:e05b6ce02508defa285cd5e0eb55e753fc03d1b5a346e27ee03d06cb2e27fa3e'}
+  - {seq: 1, role: markers, filename: assets/KR6o0025_001-X.markers.yaml, hash: 'sha256:0ce8f2749555fe9aab8eaf3cbdd97fc1d2f55dfffcc5cfa4ef36258e794a10e1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6o0025_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 因明疏抄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0025_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 34984
+  label: 因明疏抄略記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0025_X_001-mulu-1
+    span:
+    - body
+    - 14269
+    - 14269
+  label: 因明入正理論略抄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0025_X_001-mulu-2
+    span:
+    - body
+    - 24110
+    - 24110
+  label: 因明入正理論後疏
+  type: mulu
+  level: 1
+hash: sha256:77e906113edf3d4b26ea8cc5a487695387b5ab1050a214b971f277323aa8f9f9

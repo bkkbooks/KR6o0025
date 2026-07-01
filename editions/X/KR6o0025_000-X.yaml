@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6o0025/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  markers:
+  - {type: 其他, offset: 0, content: 因明疏抄, id: KR6o0025_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 因明入正理論疏抄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X53/X53n0855.xml
+    old_id: X53n0855
+hash: sha256:b58aa8240f32650ecd44838997d41f03b9b1950be7b5a16024a5b78d42dbe3d8
