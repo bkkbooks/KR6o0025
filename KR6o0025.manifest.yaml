@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0025_000.yaml, hash: 'sha256:b58aa8240f32650ecd44838997d41f03b9b1950be7b5a16024a5b78d42dbe3d8'}
-  - {seq: 1, filename: KR6o0025_001.yaml, hash: 'sha256:6139e47806047217a4d1a063fde12b4498b6e59f2cfcf818a88aefe50e74420c'}
+  - {seq: 1, filename: KR6o0025_001.yaml, hash: 'sha256:63c7b00776e136a59cabd53417a74bce438603c276bb2c9a8fa3b16a76cdcd2c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6o0025_001.markers.yaml, hash: 'sha256:096ecbb1d80578dd57de5fb3db3eb5b4076be3a69330f02380d00d436ecce9d5'}
+  - {seq: 0, role: markers, filename: assets/KR6o0025_000.markers.yaml, hash: 'sha256:91397edf4500e3e1a44b037a06728e2464546e37c550f2e4c0da3d9f6f819032'}
+  - {seq: 1, role: markers, filename: assets/KR6o0025_001.markers.yaml, hash: 'sha256:56853c770e7c2d78df100057b56791f05fc58da46a2fb77061307fce18c0d42b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -66,7 +67,4 @@ table_of_contents:
   label: 因明入正理論後疏
   type: mulu
   level: 1
-hash: sha256:6a306ae870b93796d71736f518e26a78e7f9c57dc38639e19f80880243334e3c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:dfb94e5752f08ff9fb6742a7c70881d52ee13af07f85f7e4a65e700d8b32f531
