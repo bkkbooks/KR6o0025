@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6o0025/v1
 canonical_location: https://kanripo.org/bkk/KR6o0025/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 因明入正理論疏抄
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0025_000.yaml, hash: 'sha256:b58aa8240f32650ecd44838997d41f03b9b1950be7b5a16024a5b78d42dbe3d8'}
-  - {seq: 1, filename: KR6o0025_001.yaml, hash: 'sha256:63c7b00776e136a59cabd53417a74bce438603c276bb2c9a8fa3b16a76cdcd2c'}
+  - {seq: 1, filename: KR6o0025_001.yaml, hash: 'sha256:890b9a81170829980a0a0797567f679ebf3252639c7052a8fb5b568361c41f6b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6o0025_000.markers.yaml, hash: 'sha256:91397edf4500e3e1a44b037a06728e2464546e37c550f2e4c0da3d9f6f819032'}
-  - {seq: 1, role: markers, filename: assets/KR6o0025_001.markers.yaml, hash: 'sha256:56853c770e7c2d78df100057b56791f05fc58da46a2fb77061307fce18c0d42b'}
+  - {seq: 1, role: markers, filename: assets/KR6o0025_001.markers.yaml, hash: 'sha256:18bf163829b259bb9a7b2370cb71cbb44182e638ce206a84f5d01bc2205327a7'}
 table_of_contents:
 - ref:
     seq: 0
@@ -67,4 +67,7 @@ table_of_contents:
   label: 因明入正理論後疏
   type: mulu
   level: 1
-hash: sha256:dfb94e5752f08ff9fb6742a7c70881d52ee13af07f85f7e4a65e700d8b32f531
+hash: sha256:538591a6650774c6410a53e90559fe2b8bbea6f2bf3ea07b09093a26ea9e08bd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
